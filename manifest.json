@@ -1,0 +1,13 @@
+
+{
+  "name": "Currículo - Maria Elenilda",
+  "short_name": "Meu Currículo",
+  "description": "Currículo profissional de Maria Elenilda Almeida Mesquita",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#142B4A",
+  "theme_color": "#142B4A",
+  "icons": []
+}
