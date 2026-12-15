@@ -8,6 +8,7 @@
 <title>Currículo - Maria Elenilda</title>
 
 <meta name="theme-color" content="#142B4A">
+
 <link rel="manifest" href="manifest.json">
 
 <style>
@@ -19,115 +20,188 @@ body {
     font-family: Arial, sans-serif;
     background: #142B4A;
     margin: 0;
-    padding: 25px 15px;
+    padding: 25px 12px;
     color: #333;
 }
 
-.container {
-    max-width: 650px;
-    margin: auto;
+.curriculo {
     background: white;
-    padding: 30px;
-    border-radius: 15px;
-    box-shadow: 0 4px 15px #09182b;
+    max-width: 750px;
+    margin: auto;
+    padding: 45px;
+    border-radius: 22px;
 }
 
-header {
+.cabecalho {
     text-align: center;
-    border-bottom: 3px solid #F5C542;
-    padding-bottom: 20px;
+    padding-bottom: 35px;
+    border-bottom: 5px solid #EAC642;
+    margin-bottom: 40px;
 }
 
 .logo {
-    width: 110px;
-    height: 110px;
+    width: 130px;
+    height: 130px;
     object-fit: contain;
-    display: block;
-    margin: 0 auto 15px;
+    margin-bottom: 20px;
 }
 
 h1 {
     color: #142B4A;
-    margin-bottom: 8px;
+    font-size: 36px;
+    margin: 10px 0;
+}
+
+.localizacao {
+    font-size: 21px;
+    color: #444;
+    margin-top: 30px;
 }
 
 h2 {
     color: #142B4A;
-    border-bottom: 2px solid #F5C542;
-    padding-bottom: 7px;
-    font-size: 19px;
+    font-size: 25px;
+    border-bottom: 3px solid #EAC642;
+    padding-bottom: 12px;
+    margin-top: 35px;
 }
 
 p {
-    line-height: 1.6;
+    font-size: 19px;
+    line-height: 1.8;
 }
 
-section {
-    margin-top: 25px;
+.escola {
+    background: #F5F7FA;
+    border-left: 5px solid #EAC642;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 8px;
+}
+
+.escola strong {
+    color: #142B4A;
 }
 
 footer {
     text-align: center;
-    margin-top: 25px;
-    color: #142B4A;
-    font-size: 12px;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 2px solid #EAC642;
+    color: #666;
+    font-size: 14px;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 15px 10px;
+    }
+
+    .curriculo {
+        padding: 30px 22px;
+    }
+
+    h1 {
+        font-size: 29px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    p {
+        font-size: 17px;
+    }
+
+    .logo {
+        width: 115px;
+        height: 115px;
+    }
 }
 </style>
 </head>
 
 <body>
 
-<div class="container">
+<main class="curriculo">
 
-<header>
+    <header class="cabecalho">
 
-<img src="logo.png"
-alt="Logo da Escola Estadual Abel Freire Coelho"
-class="logo">
+        <img src="logo.png"
+             alt="Logo da Escola Estadual Abel Freire Coelho"
+             class="logo">
 
-<h1>Maria Elenilda Almeida Mesquita</h1>
+        <h1>Maria Elenilda Almeida Mesquita</h1>
 
-<p>Mossoró - Rio Grande do Norte</p>
+        <p class="localizacao">
+            Mossoró - Rio Grande do Norte
+        </p>
 
-</header>
+    </header>
 
-<section>
-<h2>Objetivo Profissional</h2>
-<p>
-Busco uma oportunidade para desenvolver minhas habilidades,
-adquirir conhecimentos e conquistar minha primeira experiência profissional.
-</p>
-</section>
+    <section>
+        <h2>Objetivo Profissional</h2>
 
-<section>
-<h2>Formação Acadêmica</h2>
-<p><strong>Ensino Médio:</strong> 3º ano em andamento.</p>
-<p><strong>Curso Técnico:</strong> Informática.</p>
-</section>
+        <p>
+            Busco uma oportunidade para desenvolver minhas
+            habilidades, adquirir conhecimentos e conquistar
+            minha primeira experiência profissional.
+        </p>
+    </section>
 
-<section>
-<h2>Conhecimentos</h2>
-<p>Informática básica, HTML e tecnologia.</p>
-</section>
+    <section>
+        <h2>Formação Acadêmica</h2>
 
-<section>
-<h2>Habilidades</h2>
-<p>
-Comunicação, organização, criatividade, responsabilidade
-e trabalho em equipe.
-</p>
-</section>
+        <div class="escola">
+            <p>
+                <strong>Instituição de Ensino:</strong><br>
+                Escola Estadual Abel Freire Coelho
+            </p>
 
-<section>
-<h2>Experiência Profissional</h2>
-<p>Em busca da primeira oportunidade profissional.</p>
-</section>
+            <p>
+                <strong>Ensino Médio:</strong><br>
+                3º ano em andamento.
+            </p>
 
-<footer>
-Currículo profissional
-</footer>
+            <p>
+                <strong>Curso Técnico:</strong><br>
+                Técnico em Informática.
+            </p>
+        </div>
+    </section>
 
-</div>
+    <section>
+        <h2>Conhecimentos</h2>
+
+        <p>
+            Informática básica, HTML e tecnologia.
+        </p>
+    </section>
+
+    <section>
+        <h2>Habilidades</h2>
+
+        <p>
+            Comunicação, organização, responsabilidade,
+            facilidade para aprender e trabalho em equipe.
+        </p>
+    </section>
+
+    <section>
+        <h2>Informações Complementares</h2>
+
+        <p>
+            Interesse em adquirir novas experiências,
+            desenvolver competências profissionais e
+            ampliar conhecimentos na área de tecnologia.
+        </p>
+    </section>
+
+    <footer>
+        Currículo Profissional - Maria Elenilda Almeida Mesquita
+    </footer>
+
+</main>
 
 </body>
 </html>
